@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "218412565170",
+    "project_id": "bpsinfoapp-162523",
+    "storage_bucket": "bpsinfoapp-162523.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218412565170:android:8d88969114d971eb017fab",
+        "android_client_info": {
+          "package_name": "com.bpsinfo.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "218412565170-spte680begbi57do120mflsjn6c72e8d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCP7fuycKMw69wKFJ7A5-mVnhUUlJNF_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "218412565170-spte680begbi57do120mflsjn6c72e8d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
